@@ -8,6 +8,7 @@
   <meta property="og:title" content="SnapLingo — Lee en inglés sin perder el hilo">
   <meta property="og:description" content="Selecciona, pulsa Alt+Q y entiende. Traducción instantánea sobre cualquier app de Windows.">
   <meta property="og:image" content="icon.png">
+  <meta name="theme-color" content="#4a2bc4">
   <link rel="icon" href="icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +21,7 @@
       <a class="brand" href="./"><img src="icon.png" alt="">SnapLingo</a>
       <nav>
         <a href="#funciones">Funciones</a>
+        <a href="#pasos">Cómo empezar</a>
         <a href="privacy.html">Privacidad</a>
         <a class="pill" href="#descargar">Descargar</a>
       </nav>
@@ -28,91 +30,117 @@
 
   <main>
     <div class="hero">
+      <svg class="blob blob-a" viewBox="0 0 200 200" aria-hidden="true"><path d="M43.2-62.4C56.9-51.6 68.6-38.6 74.3-22.9 80-7.2 79.6 11.2 72.4 26.3 65.2 41.4 51.2 53.2 35.6 61.6 20 70 2.8 75-15.6 73.7-34 72.4-53.6 64.8-65.2 50.6-76.8 36.4-80.4 15.6-76.6-3.1-72.8-21.8-61.6-38.4-47.3-49.4-33 -60.4-16.5-65.8-.3-65.4 15.9-65 29.5-73.2 43.2-62.4Z" transform="translate(100 100)"/></svg>
+      <svg class="blob blob-b" viewBox="0 0 200 200" aria-hidden="true"><path d="M38.9-55.5C51.4-45.5 62.9-35.2 69.1-21.6 75.3-8 76.2 8.9 70.4 22.9 64.6 36.9 52.1 48 38.1 57.6 24.1 67.2 8.6 75.3-7.9 76.3-24.4 77.3-41.9 71.2-53.8 59.6-65.7 48-72 30.9-73.1 14.2-74.2-2.5-70.1-18.8-61.4-31.6-52.7-44.4-39.4-53.7-25.6-63.2-11.8-72.7 2.5-82.4 14.6-79.6 26.7-76.8 26.4-65.5 38.9-55.5Z" transform="translate(100 100)"/></svg>
       <div class="wrap">
-        <h1>Lee en inglés<br><span>sin perder el hilo.</span></h1>
-        <p class="lead">Selecciona cualquier texto, pulsa <kbd>Alt</kbd> + <kbd>Q</kbd> y la traducción al español aparece justo ahí.</p>
+        <span class="hello">👋 Hola, lector curioso</span>
+        <h1>Lee en inglés<br><span class="grad-text">sin perder el hilo.</span></h1>
+        <p class="lead">Selecciona cualquier texto, pulsa <kbd>Alt</kbd> + <kbd>Q</kbd> y la traducción al español aparece justo ahí. Así de fácil.</p>
         <div class="actions">
-          <a class="btn brand-btn" href="#descargar">
+          <a class="btn primary" href="#descargar">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.5 1.3L21 21v-8.4h-9.5v7.2Zm0-15.6v7.3H21V3l-9.5 1.2Z"/></svg>
             Muy pronto en Microsoft Store
           </a>
-          <a class="link" href="#funciones">Ver funciones →</a>
+          <a class="btn soft" href="#funciones">Ver funciones</a>
         </div>
-        <p class="note">Gratis · Sin cuenta · Windows 10 y 11</p>
+        <ul class="chips">
+          <li><span>🎁</span>Gratis</li>
+          <li><span>🔓</span>Sin cuenta</li>
+          <li><span>🪟</span>Windows 10 y 11</li>
+        </ul>
 
-        <div class="demo" aria-hidden="true">
-          <p>The secret isn't talent. Learning a language is mostly about <span class="target">staying curious</span> every single day.</p>
-          <div class="popup"><span class="from">staying curious</span><span class="arrow">→</span><span class="to grad-text">ser curioso</span></div>
-          <div class="shortcut"><kbd>Alt</kbd>+<kbd>Q</kbd></div>
+        <div class="stage" aria-hidden="true">
+          <span class="sticker sun">⚡ ¡0,3 segundos!</span>
+          <div class="demo">
+            <div class="demo-bar"><i></i><i></i><i></i></div>
+            <p>The secret isn't talent. Learning a language is mostly about <span class="target">staying curious</span> every single day.</p>
+            <div class="popup">
+              <img src="icon.png" alt="">
+              <div><small>staying curious</small><strong>ser curioso</strong></div>
+              <span class="star">★</span>
+            </div>
+            <div class="shortcut"><kbd>Alt</kbd><b>+</b><kbd>Q</kbd></div>
+          </div>
+          <span class="sticker mint">🧠 Guardado en tu vocabulario</span>
         </div>
       </div>
     </div>
 
-    <section id="funciones">
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50c160 30 320 40 480 25S800 15 960 20s320 40 480 35v35H0Z"/></svg>
+
+    <section id="funciones" class="tinted">
       <div class="wrap">
-        <h2 class="section-title">Todo lo necesario. Nada más.</h2>
-        <p class="section-lead">Para quien lee documentación, artículos o PDFs en inglés.</p>
+        <span class="eyebrow">Funciones</span>
+        <h2 class="section-title">Pequeña, rápida y <span class="grad-text">muy útil.</span></h2>
+        <p class="section-lead">Para quien lee documentación, artículos o PDFs en inglés y quiere entenderlos sin salir de ahí.</p>
         <div class="features">
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+          <div class="feature lav">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
             <h3>En cualquier aplicación</h3>
             <p>Navegadores, Word, lectores PDF, VS Code… donde puedas seleccionar texto.</p>
           </div>
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <div class="feature peach">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
             <h3>Sin interrupciones</h3>
             <p>Aparece junto al texto y se cierra con Esc. Sigues en la misma ventana.</p>
           </div>
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
-            <h3>Pronunciación</h3>
+          <div class="feature sky">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></div>
+            <h3>Escucha la pronunciación</h3>
             <p>En palabras sueltas: IPA, un ejemplo de uso y audio en inglés.</p>
           </div>
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3Z"/></svg>
-            <h3>Tu vocabulario</h3>
-            <p>Guarda palabras y expórtalas a CSV para repasarlas o usarlas en Anki.</p>
+          <div class="feature sun">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></div>
+            <h3>Arma tu vocabulario</h3>
+            <p>Guarda palabras con la estrella y expórtalas a CSV o Anki.</p>
           </div>
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <h3>Historial</h3>
+          <div class="feature mint">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Historial automático</h3>
             <p>Revisa lo que tradujiste. Se borra solo tras el plazo que elijas.</p>
           </div>
-          <div class="feature">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/></svg>
-            <h3>Privado</h3>
-            <p>Sin cuenta, sin publicidad y sin rastreo.</p>
+          <div class="feature rose">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Privado por diseño</h3>
+            <p>Sin cuenta, sin publicidad y sin rastreo. Tu portapapeles queda como estaba.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section>
+    <svg class="wave flip" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50c160 30 320 40 480 25S800 15 960 20s320 40 480 35v35H0Z"/></svg>
+
+    <section id="pasos">
       <div class="wrap">
-        <h2 class="section-title">Empieza en un minuto.</h2>
+        <span class="eyebrow">Empieza en un minuto</span>
+        <h2 class="section-title">Tres pasos y a leer.</h2>
         <div class="steps">
-          <div class="step"><h3>Instala</h3><p>Desde Microsoft Store. Queda en la bandeja y arranca con Windows.</p></div>
-          <div class="step"><h3>Selecciona</h3><p>Una palabra, una frase o un párrafo, en cualquier aplicación.</p></div>
-          <div class="step"><h3>Pulsa <kbd>Alt</kbd> + <kbd>Q</kbd></h3><p>Lee la traducción al instante. El atajo se puede cambiar.</p></div>
+          <div class="step"><div class="num">1</div><h3>Instala</h3><p>Desde Microsoft Store. Vive en la bandeja, junto al reloj, y arranca con Windows.</p></div>
+          <div class="step"><div class="num">2</div><h3>Selecciona</h3><p>Una palabra, una frase o un párrafo entero, en cualquier aplicación.</p></div>
+          <div class="step"><div class="num">3</div><h3>Pulsa <kbd>Alt</kbd> + <kbd>Q</kbd></h3><p>Lee la traducción al instante. El atajo se puede cambiar.</p></div>
         </div>
       </div>
     </section>
 
     <section id="descargar" class="final">
       <div class="wrap">
-        <h2 class="section-title">Deja de cambiar de pestaña.</h2>
-        <p class="section-lead">SnapLingo llegará muy pronto a Microsoft Store. Gratis.</p>
-        <a class="btn" aria-disabled="true">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.5 1.3L21 21v-8.4h-9.5v7.2Zm0-15.6v7.3H21V3l-9.5 1.2Z"/></svg>
-          Próximamente en Microsoft Store
-        </a>
+        <div class="cta">
+          <span class="ring r1"></span><span class="ring r2"></span><span class="dot-pattern"></span>
+          <span class="emoji" aria-hidden="true">🎉</span>
+          <h2>Deja de cambiar de pestaña.<br>Empieza a entender.</h2>
+          <p>SnapLingo llegará muy pronto a Microsoft Store. Gratis, para siempre.</p>
+          <a class="btn light" aria-disabled="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.5 1.3L21 21v-8.4h-9.5v7.2Zm0-15.6v7.3H21V3l-9.5 1.2Z"/></svg>
+            Próximamente en Microsoft Store
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <span>© 2026 SnapLingo</span>
+      <span>© 2026 SnapLingo · Hecho con 💜 para quienes leen en inglés</span>
       <span><a href="privacy.html">Privacidad</a><a href="https://github.com/ronald-bismar/snaplingo/issues">Soporte</a></span>
     </div>
   </footer>
